@@ -7,7 +7,9 @@ frontend template. No build step: open `index.html` and it runs.
 
 ## Preview
 
-![PulseFit Dashboard Preview](image.png)
+**[Try PulseFit in your browser](https://laluarifta.github.io/fitness_workout_dashboard/)** — switch from **Workout Session** to **Dashboard Overview** to see the sample weekly activity.
+
+[![PulseFit Dashboard Preview](image.png)](https://laluarifta.github.io/fitness_workout_dashboard/)
 
 ## Features
 
