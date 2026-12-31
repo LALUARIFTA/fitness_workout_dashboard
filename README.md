@@ -1,6 +1,6 @@
 # PulseFit — Fitness Workout Dashboard Template
 
-Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA) · [Portofolio](https://porto.laluarif.site/)
 
 Interactive fitness dashboard, restructured from a single HTML file into a reusable
 frontend template. No build step: open `index.html` and it runs.
